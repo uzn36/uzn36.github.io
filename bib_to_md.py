@@ -14,7 +14,7 @@ URL_MAP = {
     "choi2025safeguarding": "https://aclanthology.org/2025.findings-emnlp.0/",
     "choi2025temporal": "https://doi.org/10.1016/j.engappai.2024.111490",
     "park2025multi": "https://proceedings.neurips.cc/paper/2025",
-    "choi2024leveraging": "https://arxiv.org/abs/2412.09842",
+    "choi2027leveraging": "https://doi.org/10.1016/j.ins.2026.124520",
     "kim2024bayesnam": "https://arxiv.org/abs/2411.06367",
     "park2024distribution": "https://openaccess.thecvf.com/content/CVPR2024/html/Park_In-distribution_Public_Data_Synthesis_with_Diffusion_Models_for_Differentially_Private_CVPR_2024_paper.html",
     "choi2024fair": "https://ojs.aaai.org/index.php/AAAI/article/view/30202",
