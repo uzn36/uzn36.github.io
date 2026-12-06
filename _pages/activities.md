@@ -26,7 +26,7 @@ author_profile: false
 
 * **Youlchon AI Scholarship**, Youlchon AI Star, 2025
 * **Doctoral Student Research Grant**, Ministry of Science and ICT, Korea (Graduate Research Fellowship in Science and Engineering), 2023–2025
-* **Samsung Best TA Award**, Samsung Data Scientist for Device Solution, 2021
+<!-- * **Samsung Best TA Award**, Samsung Data Scientist for Device Solution, 2021 -->
 * **National Science and Technology Scholarship** (full tuition), Ministry of Science, Korea, 2019–2020
 
 ---
@@ -58,14 +58,14 @@ IEEE Transactions on Pattern Analysis and Machine Intelligence, Pattern Recognit
 * **Financial Machine Learning** — School of Finance (Spring 2025)
 * **Financial Programming 2** — School of Finance (Fall 2024)
 
-### Teaching Assistant, Seoul National University
-* **Mathematical Methods for Industrial Management** — Department of Industrial Engineering, Prof. Jaewook Lee (2022)
+<!-- ### Teaching Assistant, Seoul National University
+* **Mathematical Methods for Industrial Management** — Department of Industrial Engineering, Prof. Jaewook Lee (2022) -->
 
-### Instructor / TA, Corporate Education Programs (SNU)
+<!-- ### Instructor / TA, Corporate Education Programs (SNU)
 * **HD Hyundai** — Nonlinear Time Series Analysis (2023–2024)
 * **Woori Bank** — Big Data Analysis with Python and Deep Learning with PyTorch (2022)
 * **SNU Big Data FinTech** — Optimization and Machine Learning (2022–2024)
 * **SNU Big Data AI CEO Program** (2024–2025)
 * **Samsung Data Scientist for Device Solution** — Optimization (2021–2025)
-* **Samsung Data Scientist for Device Solution** — Linear Algebra (2021–2022)
+* **Samsung Data Scientist for Device Solution** — Linear Algebra (2021–2022) -->
 
