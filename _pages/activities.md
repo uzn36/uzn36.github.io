@@ -17,6 +17,9 @@ author_profile: false
 3. **Method and system for detecting adversarial speech example**
    * Application No. 1020230087024, filed 2023.07.05
 
+4. **Method for generating watermarked time-series data, method for detecting watermark, and apparatus for performing the same**
+   * Application No. 10-2026-0245293, filed 2026.11.30
+
 ---
 
 ## Awards, Scholarships, & Fellowships
@@ -30,7 +33,8 @@ author_profile: false
 
 ## Invited Talks
 
-* **"Trustworthy AI"** — UNIST Industrial Engineering Relay Seminar, Ulsan National Institute of Science and Technology (UNIST), Sep 2026
+* **"Trustworthy LLM Agents: Privacy, Safety, and Reliability in Long-Horizon Interactions"** — AI & Natural Sciences Seminar, Korea Institute for Advanced Study (KIAS), Nov 2026
+* **"Trustworthy AI"** — UNIST IE Relay Seminar, Ulsan National Institute of Science and Technology (UNIST), Sep 2026
 
 ---
 
